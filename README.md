@@ -14,8 +14,11 @@
   Frontend Developer • Java & C++ Developer • Software Engineer • CS Student
 </h3>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&color=3B82F6¢er=true&vCenter=true&width=700&lines=Frontend+Developer;React+%26+Vite+Developer;Java+%26+C%2B%2B+Developer;AI+Automation+%26+Workflows;Computer+Science+Student;Future+Full+Stack+Developer" alt="Typing SVG" />
+</p> -->
+<p align="center">
+  <img src="./assets/typing.svg" alt="Typing Animation" />
 </p>
 
 <p align="center">
