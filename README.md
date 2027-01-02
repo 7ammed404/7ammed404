@@ -11,12 +11,9 @@
 </h1>
 
 <h3 align="center">
-  Frontend Developer • Java & C++ Developer • Software Engineer • CS Student
+  Front-End Developer • React & Next.js • Java & C++ Developer • CS Student
 </h3>
 
-<!-- <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&size=24&duration=3000&pause=1000&color=3B82F6¢er=true&vCenter=true&width=700&lines=Frontend+Developer;React+%26+Vite+Developer;Java+%26+C%2B%2B+Developer;AI+Automation+%26+Workflows;Computer+Science+Student;Future+Full+Stack+Developer" alt="Typing SVG" />
-</p> -->
 <p align="center">
   <img src="./assets/typing.svg" alt="Typing Animation" />
 </p>
@@ -25,7 +22,7 @@
   <a href="https://github.com/7ammed404">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/abdelrahman-hammed-9b8a793a3/">
+  <a href="https://www.linkedin.com/in/abdelrahman-hammed-dev/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="mailto:abdelrahmanhammed4@gmail.com">
@@ -36,22 +33,18 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=7ammed404&style=for-the-badge&color=0e75b6"/>
-</p>
-
 ---
 
 # 💫 About Me
 
 ```yaml
 Name: Abdelrahman Hammed
-Location: Egypt 🇪🇬
+Location: Cairo, Egypt 🇪🇬
 University: Al-Azhar University
 Degree: Computer Science Student
-Current Focus: Full-Stack Web Development (React, Supabase, Firebase) & Problem Solving
+Current Focus: Full-Stack Web Development (React, Next.js, TypeScript, Supabase) & Problem Solving
 Goal: Become a Professional Full Stack Software Engineer
-Portfolio: [https://7ammed404.github.io/Abdelrahman/](https://7ammed404.github.io/Abdelrahman/)
+Portfolio: https://7ammed404.github.io/Abdelrahman/
 ```
 
 ---
@@ -60,7 +53,7 @@ Portfolio: [https://7ammed404.github.io/Abdelrahman/](https://7ammed404.github.i
 
 ### 🌐 Frontend
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,react,vite" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,tailwind,react,nextjs,vite" />
 </p>
 
 ### 💻 Programming Languages
@@ -99,16 +92,44 @@ Portfolio: [https://7ammed404.github.io/Abdelrahman/](https://7ammed404.github.i
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>🌐 Personal Portfolio</h3>
-      <p>Interactive developer portfolio with Dark/Light mode and responsive design.</p>
-      <p>🔗 <a href="https://7ammed404.github.io/Abdelrahman/">Live Demo</a></p>
-      <p>⚙️ HTML • CSS • JavaScript</p>
+      <h3>🌿 sanctuary</h3>
+      <p>A calm productivity workspace for tasks, focus sessions, notes, study rooms, and an AI companion.</p>
+      <p>🔗 <a href="https://sanctuary-tau-ten.vercel.app/">Live Demo</a></p>
+      <p>⚙️ React • Vite • Supabase • Gemini • Tailwind CSS</p>
     </td>
     <td width="50%" valign="top">
+      <h3>🌐 Personal Portfolio</h3>
+      <p>Interactive developer portfolio with Dark/Light mode and responsive design.</p>
+      <p>🔗 <a href="https://7ammed404.github.io/Abdelrahman/">Live Demo</a> • <a href="https://github.com/7ammed404/Abdelrahman">GitHub</a></p>
+      <p>⚙️ HTML • CSS • JavaScript</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⌚ LUXORA Store</h3>
+      <p>An elegant digital catalog and showcase for luxury watches and signature perfumes.</p>
+      <p>🔗 <a href="https://github.com/7ammed404/luxora-store">View on GitHub</a></p>
+      <p>⚙️ TypeScript • Responsive Design</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📊 Data Grid</h3>
+      <p>Interactive browser-based Excel & CSV dashboard with dynamic charts, KPIs, and data management.</p>
+      <p>🔗 <a href="https://github.com/7ammed404/data-grid">View on GitHub</a></p>
+      <p>⚙️ HTML • CSS • JavaScript</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h3>🛒 Smart Store System</h3>
-      <p>Desktop management application featuring product catalog, shopping cart, and dashboard GUI.</p>
-      <p>🔗 <a href="https://github.com/7ammed404">View on GitHub</a></p>
+      <p>JavaFX POS, inventory & sales management system built with OOP.</p>
+      <p>🔗 <a href="https://github.com/7ammed404/smart-store-javafx">View on GitHub</a></p>
       <p>⚙️ Java • JavaFX • OOP</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>📦 Product Inventory CRUD</h3>
+      <p>Responsive product inventory system with real-time price calculation, custom alerts, and LocalStorage persistence.</p>
+      <p>🔗 <a href="https://github.com/7ammed404/product-inventory-crud">View on GitHub</a></p>
+      <p>⚙️ HTML • CSS • JavaScript • LocalStorage</p>
     </td>
   </tr>
 </table>
@@ -126,12 +147,11 @@ Portfolio: [https://7ammed404.github.io/Abdelrahman/](https://7ammed404.github.i
 
 ---
 
-# 🎯 2026 Roadmap & Goals
+# 🎯 2027 Roadmap & Goals
 
 ```text
-✅ HTML, CSS, Tailwind CSS
-✅ JavaScript & React
-✅ Firebase & Supabase
+✅ HTML, CSS, Tailwind CSS & JavaScript
+🔄 React, Next.js & TypeScript — building real projects
 🔄 Data Structures & Algorithms (C++)
 🔄 Python & AI Automation
 ⏳ Backend Engineering & Spring Boot
@@ -143,18 +163,12 @@ Portfolio: [https://7ammed404.github.io/Abdelrahman/](https://7ammed404.github.i
 # 📫 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/7ammed404">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-  <a href="https://www.linkedin.com/in/abdelrahman-hammed-9b8a793a3/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="mailto:abdelrahmanhammed4@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+  <a href="https://www.linkedin.com/in/abdelrahman-hammed-dev/">LinkedIn</a> •
+  <a href="https://7ammed404.github.io/Abdelrahman/">Portfolio</a> •
+  <a href="mailto:abdelrahmanhammed4@gmail.com">abdelrahmanhammed4@gmail.com</a>
 </p>
 
 <div align="center">
   <blockquote>💙 <b>"Code. Learn. Build. Repeat."</b></blockquote>
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:0F172A,100:2563EB§ion=footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&height=150&color=0:0F172A,100:2563EB&section=footer"/>
 </div>
